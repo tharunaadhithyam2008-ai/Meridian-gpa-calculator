@@ -1,0 +1,6 @@
+{
+  "name": "Meridian GPA — 3D Semester & Cumulative GPA Calculator",
+  "description": "Interactive 3D academic GPA and cumulative CGPA calculator supporting 4.0 and 10-point scales, live credit analytics, target GPA estimation, CSV export, and light/dark themes.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
