@@ -6,6 +6,8 @@ import {defineConfig} from 'vite';
 
 export default defineConfig(() => {
   return {
+    // Serve correctly from the repository path on GitHub Pages.
+    base: '/Meridian-gpa-calculator/',
     plugins: [
       react(),
       tailwindcss(),
